@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>健康飲食 AI 訓練資料</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #27ae60;
+            --bg-color: #f4f7f6;
+            --text-color: #34495e;
+            --border-color: #dcdde1;
+        }
+        body {
+            font-family: "Segoe UI", "Microsoft JhengHei", sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        header {
+            text-align: center;
+            border-bottom: 3px solid var(--accent-color);
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+        }
+        h1 {
+            margin: 0;
+            color: var(--primary-color);
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+        section {
+            margin-bottom: 35px;
+        }
+        h2 {
+            font-size: 20px;
+            color: var(--accent-color);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            margin-bottom: 15px;
+        }
+        .content-block {
+            padding-left: 20px;
+        }
+        p {
+            margin: 10px 0;
+        }
+        ul {
+            list-style-type: square;
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .source-box {
+            background-color: #f8f9fa;
+            border: 1px dashed var(--border-color);
+            padding: 20px;
+            margin-top: 50px;
+            border-radius: 8px;
+        }
+        .source-title {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 10px;
+            color: #7f8c8d;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+        .source-list {
+            font-size: 14px;
+            color: #7f8c8d;
+            list-style: none;
+            padding: 0;
+        }
+        .source-list li {
+            margin-bottom: 5px;
+        }
+        strong {
+            color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>健康飲食 AI 訓練資料</h1>
+    </header>
+
+    <section>
+        <h2>1. 什麼是健康食物</h2>
+        <div class="content-block">
+            <p>健康食物通常指<strong>天然、少加工、營養密度高</strong>的食物，例如蔬菜、水果、全穀類、豆類、堅果與適量蛋白質食物。</p>
+            <ul>
+                <li><strong>WHO 建議：</strong>多吃蔬果、豆類、堅果與全穀，並限制自由糖、飽和脂肪、反式脂肪與鹽的攝取。</li>
+                <li><strong>痛風飲食建議：</strong>選擇低脂、少油、低嘌呤或較均衡的食物組合，例如蔬菜、水果、全穀、低脂乳製品與適量蛋白質。</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>2. 均衡飲食原則</h2>
+        <div class="content-block">
+            <p>均衡飲食是指從不同食物類別中，按適當比例攝取食物，以獲得身體所需的各種營養素。</p>
+            <ul>
+                <li><strong>NHS 指出：</strong>均衡飲食應包含：每天至少 5 份蔬果、主食以高纖澱粉類為主、適量乳製品、豆類／魚／蛋／肉等蛋白質，以及少量不飽和油脂。</li>
+                <li><strong>WHO 建議：</strong>每天吃多樣化食物，並控制糖、鹽、總脂肪、飽和脂肪與反式脂肪的攝取。</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>3. 健康烹調方法</h2>
+        <div class="content-block">
+            <p>建議使用<strong>蒸、焯、燉、焗、烤</strong>等低油烹調方式，減少油炸與重油快炒。</p>
+            <ul>
+                <li><strong>技巧應用：</strong>可使用不沾鍋、少油煮法，或以湯汁、香料、香草提升味道，減少額外油脂和鹽分。</li>
+                <li><strong>Mayo Clinic 建議：</strong>採用較健康的料理技巧（如蒸、焗、烤、燒烤），但必須避免過度焦黑或高溫燒焦。</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>4. 常見錯誤飲食習慣</h2>
+        <div class="content-block">
+            <ul>
+                <li>經常攝取<strong>高糖食物與含糖飲品</strong>（如汽水、甜點、果汁飲料與快餐）。</li>
+                <li>經常攝取<strong>高鹽、高脂、油炸、加工食品</strong>，這會增加慢性病風險，亦不利於痛風控制。</li>
+                <li>攝取過多紅肉、動物內臟、部分海鮮，以及長時間空腹或暴飲暴食，皆為痛風飲食中的常見不良習慣。</li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="source-box">
+        <span class="source-title">資料來源 / Sources</span>
+        <ul class="source-list">
+            <li>• 世界衛生組織 WHO：Healthy diet / Nutrition for a healthy life</li>
+            <li>• 英國 NHS：Eating a balanced diet</li>
+            <li>• 香港政府長者健康服務 (EHS)：Dietary Principles for Gout</li>
+            <li>• Mayo Clinic：Nutrition and healthy eating - Healthy cooking</li>
+            <li>• WebMD：Gout Diet: Foods to Avoid & Low-Purine Foods</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
